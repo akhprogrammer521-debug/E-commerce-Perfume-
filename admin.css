@@ -1,0 +1,125 @@
+*{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.product-form form{
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: .5rem;
+    background: #d2d6df;
+}
+.product-form form h2{
+    text-transform: uppercase;
+    color: black;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 2.5rem;
+}
+.product-form form .box{
+    width: 100%;
+    border-radius: 10px;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.7rem;
+    margin: 1rem 0;
+    border: none;
+    outline: none;
+    color: #333;
+    transition: all 0.5s ease;
+    border-bottom: 2px solid #aaaaaa;
+}
+.product-form form .box-img{
+    width: 100%;
+    border-radius: 10px;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.7rem;
+    margin: 1rem 0;
+    border: none;
+    outline: none;
+    color: #333;
+    transition: all 0.5s ease;
+    
+}
+.message{
+    display: block;
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 2.5rem 5rem;
+    background: #03316d;
+    padding: 1.5rem 1rem;
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+}
+.btn{
+    display: block;
+    width: 100%;
+    cursor: pointer;
+    border-radius: .5rem;
+    margin-top: 1rem;
+    font-size: 1.7rem;
+    padding: 1rem 3rem;
+    background: #03316d;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+.product-form.centered{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+}
+
+.btn:hover{
+    background: rgb(142, 218, 241);
+    color: #03316d;
+    transition: all 0.5s;
+}
+.product-display{
+    margin: 2rem;
+}
+.product-display .product-display-table{
+    width: 100%;
+    text-align: center;
+}
+.product-display .product-display-table thead{
+    background: #d2d6df;
+}
+.product-display .product-display-table th{
+    padding: 1.5rem;
+    font-size: 2rem;
+}
+.product-display .product-display-table td{
+    padding: 1.5rem;
+    font-size: 2rem;
+    border-bottom: var(#03316d) ;
+}
+.product-display .product-display-table .btn{
+    text-decoration: none;
+}
+.product-display .product-display-table .btn:first-child{
+    margin-top: 0;
+}
+.product-display .product-display-table .btn:last-child{
+    background: #e90e11;
+}
+.product-display .product-display-table .btn:last-child:hover{
+    background: #1f1c1c;
+    color: #ffffff;
+}

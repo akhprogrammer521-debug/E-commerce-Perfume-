@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Detail</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <section id="perfume-details">
+        <div class="perfume-container">
+            <div class="perfume-card">
+                <img src="./pic/men4.webp" alt="2023 Model X">
+                <div class="perfume-info">
+                    <h3>2023 Model X</h3>
+                    <p class="perfume-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui totam tenetur repellendus odit, consequatur, minus, laborum non maiores libero tempore itaque excepturi officia. Fugiat consequuntur mollitia autem voluptate deserunt illum?</p>
+                    <ul>
+                        <li>Autopilot Features</li>
+                        <li>Premium Interior</li>
+                        <li>Advanced Safety Systems</li>
+                    </ul>
+                    <p class="perfume-price">$80,000</p>
+                    <button onclick="goBack()">Go Back</button>
+
+                    <button onclick="purchaseCar()">Purchase Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+       
+        function goBack() {
+            window.history.back();
+        }
+
+        function purchaseCar() {
+            alert("Thank you for your purchase!");
+        }
+    </script>
+</body>
+</html>
